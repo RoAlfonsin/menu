@@ -27,7 +27,6 @@ def parse(md: str):
             title = line[2:].strip()
             continue
         if line.startswith("# "):
-            title = line[2:].strip()
             mode = "list"
             continue
         if line.startswith("## "):
